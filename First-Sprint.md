@@ -13,10 +13,30 @@
 7. کانال های ارتباطی که معمولا آن ها را ترجیح می دهند
 8. شبکه های اجتماعی که در آن ها فعال است
 
-<a href="https://uupload.ir/view/persona_8qt3.png" target="_blank"><img src="https://s4.uupload.ir/files/persona_8qt3_thumb.png" border="0" alt="آپلود عکس" /></a>
-
+![persona](https://github.com/alikaynee/MIS-Project-2/blob/main/Persona.png)
 
 # Customer Journey Map
 
+## Big Picture
+
+![CJM](https://github.com/alikaynee/MIS-Project-2/blob/main/CJM.png)
+
 ## Stage 1 : Consideration
 
+![Stage 1](https://github.com/alikaynee/MIS-Project-2/blob/main/Stage%201.png)
+
+## Stage 2 : Decision
+
+![Stage 2](https://github.com/alikaynee/MIS-Project-2/blob/main/Stage2.png)
+
+## Stage 3 : Reservation
+
+![stage 3](https://github.com/alikaynee/MIS-Project-2/blob/main/Stage%203.png)
+
+## Stage 4 : Consuming
+
+![stage 4](https://github.com/alikaynee/MIS-Project-2/blob/main/Stage%204.png)
+
+## Stage 5 : Share Experience 
+
+![stage 5](https://github.com/alikaynee/MIS-Project-2/blob/main/Stage%205.png)
